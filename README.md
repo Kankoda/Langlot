@@ -16,8 +16,6 @@ Langlot is an on-device autocomplete & autocorrection SDK for all major Apple pl
 
 Langlot suggests words and fixes typos while the user types, and can predict the next word before it's typed. It supports many languages and runs entirely on-device, which means that it's fast, works offline, and never sends what the user types to a server.
 
-<img src="Resources/Header.jpg" alt="Header image" />
-
 
 
 ## Installation
@@ -28,7 +26,44 @@ Langlot can be installed with the Swift Package Manager:
 https://github.com/Kankoda/Langlot.git
 ```
 
-This package requires a license to be used. You can sign up for a free or paid license from the [website][Website].
+This package requires a license to be used. You can sign up for a free or paid license from the [website][Website], then register it as described in the [getting-started guide][Getting-Started].
+
+
+
+## Supported Platforms
+
+Langlot supports iOS 17, macOS 15, tvOS 17, watchOS 10, and visionOS 1.
+
+Langlot is also available for Android. See the [Android repository][Android] for more information.
+
+
+
+## Getting Started
+
+You must first use your license to unlock the SDK:
+
+```swift
+try await Langlot.registerLicense(.gumroad(licenseKey: "your-license-key"))
+```
+
+You can also use the `.langlotLicense(...)` view modifier on your app's root view, to automatically register your license on app launch:
+
+```swift
+@main
+struct MyApp: App {
+
+    var body: some Scene {
+        WindowGroup {
+            ContentView()
+                .langlotLicense(.gumroad(licenseKey: "...")) { result in
+                    // Optional result handler
+                }
+        }
+    }
+}
+```
+
+You can now start using the Langlot engine to make predictions on any text. See the [getting-started guide][Getting-Started] for more information.
 
 
 
@@ -56,4 +91,5 @@ This package requires a license to be used. You can sign up on the [product webs
 [Android]: https://github.com/Kankoda/Langlot-Android
 
 [Documentation]: https://kankoda.github.io/Langlot/
+[Getting-Started]: https://kankoda.github.io/Langlot/documentation/langlot/getting-started-article
 [LicenseStore]: https://kankoda.gumroad.com/l/langlot

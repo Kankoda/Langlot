@@ -1,0 +1,15 @@
+{
+  "originHash" : "f2408bc4af62e8f687e41085aa2e2878c147a75f31b0271d18de7c7f524d27b9",
+  "pins" : [
+    {
+      "identity" : "licensekit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/LicenseKit/LicenseKit.git",
+      "state" : {
+        "revision" : "4fdb7ed50e561b165b3b4c95d99d48092389fff0",
+        "version" : "2.4.2"
+      }
+    }
+  ],
+  "version" : 3
+}

@@ -30,14 +30,6 @@ This package requires a license to be used. You can sign up for a free or paid l
 
 
 
-## Supported Platforms
-
-Langlot supports iOS 17, macOS 15, tvOS 17, watchOS 10, and visionOS 1.
-
-Langlot is also available for Android. See the [Android repository][Android] for more information.
-
-
-
 ## Getting Started
 
 You must first use your license to unlock the SDK:
@@ -64,6 +56,52 @@ struct MyApp: App {
 ```
 
 You can now start using the Langlot engine to make predictions on any text. See the [getting-started guide][Getting-Started] for more information.
+
+
+
+## Supported Platforms
+
+Langlot supports iOS 17, macOS 15, tvOS 17, watchOS 10, and visionOS 1.
+
+Langlot is also available for Android. See the [Android repository][Android] for more information.
+
+
+
+## Languages
+
+Langlot supports the following languages:
+
+| Language               | Symbol                | Identifier | Language file |
+|------------------------|-----------------------|------------|---------------|
+| Croatian               | `.croatian`           | `hr`       | `hr`          |
+| Czech                  | `.czech`              | `cs`       | `cs`          |
+| Danish                 | `.danish`             | `da`       | `da`          |
+| Dutch                  | `.dutch`              | `nl`       | `nl`          |
+| English                | `.english`            | `en`       | `en_US`       |
+| English (Australia)    | `.englishAustralia`   | `en_AU`    | `en_GB`       |
+| English (Canada)       | `.englishCanada`      | `en_CA`    | `en_US`       |
+| English (South Africa) | `.englishSouthAfrica` | `en_ZA`    | `en_GB`       |
+| English (UK)           | `.englishGB`          | `en_GB`    | `en_GB`       |
+| English (US)           | `.englishUS`          | `en_US`    | `en_US`       |
+| Finnish                | `.finnish`            | `fi`       | `fi`          |
+| French                 | `.french`             | `fr`       | `fr`          |
+| German                 | `.german`             | `de`       | `de`          |
+| Hungarian              | `.hungarian`          | `hu`       | `hu`          |
+| Icelandic              | `.icelandic`          | `is`       | `is`          |
+| Italian                | `.italian`            | `it`       | `it`          |
+| Latvian                | `.latvian`            | `lv`       | `lv`          |
+| Lithuanian             | `.lithuanian`         | `lt`       | `lt`          |
+| Norwegian (Bokmål)     | `.norwegianBokmal`    | `nb`       | `nb`          |
+| Polish                 | `.polish`             | `pl`       | `pl`          |
+| Portuguese (Brazil)    | `.portugueseBR`       | `pt_BR`    | `pt_BR`       |
+| Portuguese (Portugal)  | `.portuguesePT`       | `pt_PT`    | `pt_PT`       |
+| Romanian               | `.romanian`           | `ro`       | `ro`          |
+| Slovak                 | `.slovak`             | `sk`       | `sk`          |
+| Slovenian              | `.slovenian`          | `sl`       | `sl`          |
+| Spanish                | `.spanish`            | `es`       | `es`          |
+| Swedish                | `.swedish`            | `sv`       | `sv`          |
+
+Each language uses a language file with a dictionary and a language model. Some languages share a language file.
 
 
 

@@ -14,7 +14,7 @@
 
 Langlot is an on-device autocomplete & autocorrection SDK for all major Apple platforms, as well as for [Android][Android].
 
-Langlot suggests words and fixes typos while the user types, and can predict the next word before it's typed. It supports many languages and runs entirely on-device, which means that it's fast, works offline, and never sends what the user types to a server.
+Langlot suggests words, fixes typos, and can predict the next word before it's typed. It supports many languages and runs entirely on-device, which means that it's fast, works offline, and never sends text to a server.
 
 
 

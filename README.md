@@ -111,6 +111,14 @@ The [online documentation][Documentation] has a thorough getting-started guide, 
 
 
 
+## Demo App
+
+The Demo folder contains a demo app that lets you test Langlot on iOS and macOS.
+
+Note that you must change the bundle ID and set up code signing to run the demo app on a physical device.  
+
+
+
 ## Contact
 
 This package is developed by [Kankoda][Kankoda] in Stockholm, Sweden. Feel free to [reach out][Email] if you have any questions or feedback, or if you need support integrating this package into your app.

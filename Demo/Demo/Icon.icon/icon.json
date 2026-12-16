@@ -1,0 +1,85 @@
+{
+  "features" : [
+    "specular-location"
+  ],
+  "fill" : {
+    "automatic-gradient" : "srgb:0.71460,0.86681,1.00000,1.00000"
+  },
+  "groups" : [
+    {
+      "blur-material" : null,
+      "layers" : [
+        {
+          "fill" : {
+            "linear-gradient" : [
+              "display-p3:0.43530,0.69238,0.86572,1.00000",
+              "display-p3:0.30225,0.46899,0.69824,1.00000"
+            ],
+            "orientation" : {
+              "start" : {
+                "x" : 0.5000000000000001,
+                "y" : 0
+              },
+              "stop" : {
+                "x" : 0.5000000000000001,
+                "y" : 1
+              }
+            }
+          },
+          "glass" : false,
+          "image-name" : "Icon-Solid.svg",
+          "name" : "Icon-Solid",
+          "position" : {
+            "scale" : 0.8,
+            "translation-in-points" : [
+              -60,
+              0
+            ]
+          }
+        }
+      ],
+      "name" : "Icon",
+      "refractivity" : {
+        "depth" : 0,
+        "enabled" : false,
+        "strength" : 0.5
+      },
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.2
+      },
+      "specular" : "inside",
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.3
+      }
+    },
+    {
+      "blur-material" : null,
+      "layers" : [
+
+      ],
+      "name" : "Badge",
+      "refractivity" : {
+        "depth" : 0,
+        "enabled" : false,
+        "strength" : 0.5
+      },
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "specular" : "inside",
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.5
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "circles" : [
+      "watchOS"
+    ],
+    "squares" : "shared"
+  }
+}

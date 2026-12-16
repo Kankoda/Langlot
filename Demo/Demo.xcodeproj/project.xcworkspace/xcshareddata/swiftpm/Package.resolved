@@ -1,0 +1,24 @@
+{
+  "originHash" : "918b59bbad40398ed6f6e73282e4a998360a54b5418992fc9ae2e6b25c6adc27",
+  "pins" : [
+    {
+      "identity" : "langlot",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Kankoda/Langlot.git",
+      "state" : {
+        "revision" : "e9fd639e2d0bbb565a2930fd74a0f5d11c147183",
+        "version" : "1.0.0"
+      }
+    },
+    {
+      "identity" : "licensekit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/LicenseKit/LicenseKit.git",
+      "state" : {
+        "revision" : "4fdb7ed50e561b165b3b4c95d99d48092389fff0",
+        "version" : "2.4.2"
+      }
+    }
+  ],
+  "version" : 3
+}
